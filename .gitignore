@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+*.log
+.env*
+.openai/
+.wrangler/
+*.csv
+*.tsv
+圈内签-抽奖公示-*.png
